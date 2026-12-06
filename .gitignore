@@ -12,3 +12,7 @@
 
 # WorkBuddy 项目数据与记忆
 /.workbuddy/
+
+# 本地浏览器内核（md2pdf 使用）
+/.browsers/
+
