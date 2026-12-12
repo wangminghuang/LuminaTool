@@ -196,3 +196,9 @@ const result = await exportHtmlElementToPdf({
 ## 相关文档
 
 `docs/pdf-export-diagnosis-and-reuse.md` 记录了“几十页 PDF 全空白”的完整排查过程：数据集、像素采样为什么曾把透明区误判成内容、预览高度为何不能用于估算页数、避分页留白块如何影响高度，以及逐页渲染的修复思路与跨项目复用步骤。
+
+## 开源协议
+
+本项目基于 [MIT License](LICENSE) 开源，Copyright (c) 2026 Minghuang Wang。
+
+你可以自由使用、修改、分发本项目代码，包括商业用途，但需保留版权声明与许可声明；软件按“原样”提供，不附带任何明示或暗示的担保。
